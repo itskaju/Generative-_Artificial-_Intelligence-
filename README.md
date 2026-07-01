@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Awesome Generative AI [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
 
 > A curated list of modern Generative Artificial Intelligence projects and services.
@@ -477,3 +478,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [FlowGPT](https://flowgpt.com/) - Amplify your workflow with the best prompts.
 - [ChatGPT Prompts for Data Science](https://github.com/travistangvh/ChatGPT-Data-Science-Prompts) - A repository of useful data science prompts for ChatGPT.
 - [Awesome ChatGPT](https://github.com/sindresorhus/awesome-chatgpt) - Another awesome list for ChatGPT.
+=======
+# GEN_AI
+A curated collection of Generative AI tools, frameworks, models, libraries, and resources covering LLMs, AI agents, image generation, coding assistants, and modern AI applications.
+>>>>>>> d654357eb9155f978686d6c5ca56883ab2127f27
